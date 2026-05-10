@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  font-size: 18px;
+
+}
+
+body {
+  background-color: #f5f0e8;
+  font-family: 'DM Sans', sans-serif;
+  color: #0f0e0d;
+}
+
+@layer components {
+
+
+  .btn-primary {
+    @apply bg-accent text-paper font-display font-semibold px-6 py-3 rounded-full hover:opacity-90 transition-all active:scale-95 text-base tracking-wide cursor-pointer;
+  }
+
+
+  .btn-ghost {
+    @apply border border-ink/20 text-ink font-body px-5 py-2.5 rounded-full hover:bg-ink/5 transition-all active:scale-95 text-base cursor-pointer;
+  }
+
+
+  .input-base {
+    @apply bg-card border border-ink/10 rounded-xl px-4 py-3.5 text-ink placeholder:text-muted focus:outline-none focus:border-accent/50 focus:ring-2 focus:ring-accent/20 transition-all w-full font-body text-base;
+  }
+}
