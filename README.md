@@ -40,12 +40,6 @@ npm run dev
 https://github.com/HSNOZAYDIN/Task_Manager
 ```
 
-## Canlı Proje
-
-> Daha sonra eklenecek.
-
----
-
 # Proje Ekran Görüntüsü
 <img width="1919" height="1075" alt="Ekran görüntüsü 2026-05-07 174234" src="https://github.com/user-attachments/assets/d0b69a9a-bfa7-4051-b423-4263fff296c0" />
 
